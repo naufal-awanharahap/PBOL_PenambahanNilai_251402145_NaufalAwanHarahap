@@ -1,5 +1,5 @@
 // Class untuk menghitung nilai kuis Andi
-public class Soal2 {
+public class Soal2NAH {
 
     // Program dimulai dari sini
     public static void main(String[] args) {
