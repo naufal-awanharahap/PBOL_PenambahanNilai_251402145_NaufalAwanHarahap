@@ -1,5 +1,5 @@
 // Class untuk menghitung biaya parkir
-public class Soal3 {
+public class Soal3NAH {
 
     // Method untuk menghitung biaya parkir
     public static int hitungBiaya(int jam) {
