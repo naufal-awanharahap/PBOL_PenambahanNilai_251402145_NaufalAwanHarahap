@@ -1,4 +1,4 @@
-// Scanner dipakai untuk baca input dari keyboard
+// biar Scanner bisa dipakai untuk baca input dari keyboard
 import java.util.Scanner;
 
 // class utama kasir
