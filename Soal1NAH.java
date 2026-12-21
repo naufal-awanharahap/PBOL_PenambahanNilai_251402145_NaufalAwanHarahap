@@ -2,7 +2,7 @@
 import java.util.Scanner;
 
 // class utama
-public class Soal1 {
+public class Soal1NAH {
 
     // program mulai dari sini
     public static void main(String[] args) {
